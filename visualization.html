@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Visualization - AUREA</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<div class="stage" id="stage">
+  <div class="bg"></div>
+  <aside class="sidebar">
+    <div class="hline h1"></div>
+    <div class="hline h2"></div>
+    <div class="vline v1"></div>
+    <div class="vline v2"></div>
+    <div class="vline v3"></div>
+    <div class="brand-name">AUREA</div>
+    <div class="brand-sub">Navigation</div>
+    <nav>
+      <a class="nav-item" href="index.html" style="top:172px" data-section="overview">
+        <img class="nav-icon" src="overview.png" alt="" />
+        <span class="nav-title">Overview</span>
+        <span class="nav-desc">Welcome page. Introduction</span>
+      </a>
+      <a class="nav-item" href="dashboard.html" style="top:226px" data-section="dashboard">
+        <img class="nav-icon" src="Dashboard.png" alt="" />
+        <span class="nav-title">Dashboard</span>
+        <span class="nav-desc">All key findings at a glance</span>
+      </a>
+      <a class="nav-item" href="database.html" style="top:280px" data-section="database">
+        <img class="nav-icon" src="database.png" alt="" />
+        <span class="nav-title">Database</span>
+        <span class="nav-desc">Full cleaned dataset table</span>
+      </a>
+      <a class="nav-item active" href="visualization.html" style="top:334px" data-section="visualization">
+        <img class="nav-icon" src="visuals.png" alt="" />
+        <span class="nav-title">Visualization</span>
+        <span class="nav-desc">Graphs, plots and insights</span>
+      </a>
+      <a class="nav-item" href="machine-learning.html" style="top:384px" data-section="machine-learning">
+        <img class="nav-icon" src="machine.png" alt="" />
+        <span class="nav-title">Machine Learning</span>
+        <span class="nav-desc">Apriori and decision tree</span>
+      </a>
+      <a class="nav-item" href="about.html" style="top:431px" data-section="about">
+        <img class="nav-icon" src="about.png" alt="" />
+        <span class="nav-title">About</span>
+        <span class="nav-desc">Project summary and research questions</span>
+      </a>
+      <a class="nav-item" href="credits.html" style="top:485px" data-section="credits">
+        <img class="nav-icon" src="credits.png" alt="" />
+        <span class="nav-title">Credits</span>
+        <span class="nav-desc">Team members and contributions</span>
+      </a>
+    </nav>
+    <img class="tower" src="tower-deco.png.png" alt="" />
+  </aside>
+  <div class="fiber"></div>
+  <img class="swirl" src="sidebar-paper.png.png" alt="" />
+  <img class="pg-icon" src="visuals.png" alt="" style="left:251px;top:30px;height:66px" />
+  <h2 class="pg-title" style="left:328px;top:38px">Visuals</h2>
+  <p class="pg-sub" style="left:328px;top:70px">Simple charts are easier to read</p>
+
+  <div class="viz-scroll">
+    <div class="viz-grid">
+      <section class="viz-box vb-light wide tall"><img class="viz-img" src="viz_corr.png" alt="Correlation heatmap" /></section>
+      <section class="viz-box vb-sand wide"><img class="viz-img" src="viz_period.png" alt="Construction period vs price" /></section>
+      <section class="viz-box vb-light"><img class="viz-img" src="viz_hist.png" alt="Price distribution" /></section>
+      <section class="viz-box vb-sand"><img class="viz-img" src="viz_bedroom.png" alt="Price by bedrooms" /></section>
+      <section class="viz-box vb-dark"><img class="viz-img" src="viz_condition.png" alt="Price by condition" /></section>
+      <section class="viz-box vb-mauve"><img class="viz-img" src="viz_living.png" alt="Price vs living area" /></section>
+    </div>
+  </div>
+<div class="aurea-mark">AUREA</div>
+</div>
+<script>
+  (function () {
+    var W = 1177, H = 737, stage = document.getElementById("stage");
+    function fit() {
+      var s = Math.min(window.innerWidth / W, window.innerHeight / H);
+      stage.style.transform = "translate(" + ((window.innerWidth - W * s) / 2) + "px," +
+                              ((window.innerHeight - H * s) / 2) + "px) scale(" + s + ")";
+    }
+    window.addEventListener("resize", fit); fit();
+    var leaving = false;
+    document.querySelectorAll("a[href]").forEach(function (a) {
+      var h = a.getAttribute("href");
+      if (!h || h.charAt(0) === "#") return;
+      a.addEventListener("click", function (e) {
+        if (e.ctrlKey || e.metaKey || e.shiftKey || e.button !== 0) return;
+        e.preventDefault();
+        if (leaving) return;
+        leaving = true;
+        stage.classList.add("leaving");
+        setTimeout(function () { window.location.href = h; }, 260);
+      });
+    });
+    window.addEventListener("pageshow", function () { leaving = false; stage.classList.remove("leaving"); });
+    document.querySelectorAll('a[href="#"]').forEach(function (a) {
+      a.addEventListener("click", function (e) { e.preventDefault(); });
+    });
+  })();
+</script>
+</body>
+</html>

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AUREA - Real Estate Analytics</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<div class="stage" id="stage">
+  <div class="bg"></div>
+  <aside class="sidebar">
+    <div class="hline h1"></div>
+    <div class="hline h2"></div>
+    <div class="vline v1"></div>
+    <div class="vline v2"></div>
+    <div class="vline v3"></div>
+    <div class="brand-name">AUREA</div>
+    <div class="brand-sub">Navigation</div>
+    <nav>
+      <a class="nav-item active" href="index.html" style="top:172px" data-section="overview">
+        <img class="nav-icon" src="overview.png" alt="" />
+        <span class="nav-title">Overview</span>
+        <span class="nav-desc">Welcome page. Introduction</span>
+      </a>
+      <a class="nav-item" href="dashboard.html" style="top:226px" data-section="dashboard">
+        <img class="nav-icon" src="Dashboard.png" alt="" />
+        <span class="nav-title">Dashboard</span>
+        <span class="nav-desc">All key findings at a glance</span>
+      </a>
+      <a class="nav-item" href="database.html" style="top:280px" data-section="database">
+        <img class="nav-icon" src="database.png" alt="" />
+        <span class="nav-title">Database</span>
+        <span class="nav-desc">Full cleaned dataset table</span>
+      </a>
+      <a class="nav-item" href="visualization.html" style="top:334px" data-section="visualization">
+        <img class="nav-icon" src="visuals.png" alt="" />
+        <span class="nav-title">Visualization</span>
+        <span class="nav-desc">Graphs, plots and insights</span>
+      </a>
+      <a class="nav-item" href="machine-learning.html" style="top:384px" data-section="machine-learning">
+        <img class="nav-icon" src="machine.png" alt="" />
+        <span class="nav-title">Machine Learning</span>
+        <span class="nav-desc">Apriori and decision tree</span>
+      </a>
+      <a class="nav-item" href="about.html" style="top:431px" data-section="about">
+        <img class="nav-icon" src="about.png" alt="" />
+        <span class="nav-title">About</span>
+        <span class="nav-desc">Project summary and research questions</span>
+      </a>
+      <a class="nav-item" href="credits.html" style="top:485px" data-section="credits">
+        <img class="nav-icon" src="credits.png" alt="" />
+        <span class="nav-title">Credits</span>
+        <span class="nav-desc">Team members and contributions</span>
+      </a>
+    </nav>
+    <img class="tower" src="tower-deco.png.png" alt="" />
+  </aside>
+  <div class="fiber"></div>
+  <img class="swirl" src="sidebar-paper.png.png" alt="" />
+
+  <h2 class="hero-title">Real Estate<br />Analytics with<br /><span class="brand-word">AUREA</span></h2>
+  <p class="hero-desc">Don&rsquo;t buy a random house across<br />the street.<br />Use real, clean and organized data<br />7,994 house sales described by<br />8 attributes</p>
+
+    <a class="card c1" href="database.html" data-target="database">
+      <img class="card-icon" src="database.png" alt="" />
+      <div class="card-text"><h3>Database</h3><p>All your data in one place<br />Easy to clean</p></div>
+    </a>
+    <a class="card c2" href="machine-learning.html" data-target="machine-learning">
+      <img class="card-icon" src="machine.png" alt="" />
+      <div class="card-text"><h3>Machine learning</h3><p>Check our algorithms<br />and decision tree</p></div>
+    </a>
+    <a class="card c3" href="visualization.html" data-target="visualization">
+      <img class="card-icon" src="visuals.png" alt="" />
+      <div class="card-text"><h3>Visuals</h3><p>Simple charts are easier<br />to read</p></div>
+    </a>
+    <a class="card c4" href="dashboard.html" data-target="dashboard">
+      <img class="card-icon" src="dashboardpurple.png" alt="" />
+      <div class="card-text"><h3>Dashboard</h3><p>Everything at one<br />glance</p></div>
+    </a>
+    <a class="card c5" href="credits.html" data-target="credits">
+      <img class="card-icon" src="credits.png" alt="" />
+      <div class="card-text"><h3>Credits</h3><p>Meet our team members</p></div>
+    </a>
+<div class="aurea-mark">AUREA</div>
+</div>
+<script>
+  (function () {
+    var W = 1177, H = 737, stage = document.getElementById("stage");
+    function fit() {
+      var s = Math.min(window.innerWidth / W, window.innerHeight / H);
+      stage.style.transform = "translate(" + ((window.innerWidth - W * s) / 2) + "px," +
+                              ((window.innerHeight - H * s) / 2) + "px) scale(" + s + ")";
+    }
+    window.addEventListener("resize", fit); fit();
+    var leaving = false;
+    document.querySelectorAll("a[href]").forEach(function (a) {
+      var h = a.getAttribute("href");
+      if (!h || h.charAt(0) === "#") return;
+      a.addEventListener("click", function (e) {
+        if (e.ctrlKey || e.metaKey || e.shiftKey || e.button !== 0) return;
+        e.preventDefault();
+        if (leaving) return;
+        leaving = true;
+        stage.classList.add("leaving");
+        setTimeout(function () { window.location.href = h; }, 260);
+      });
+    });
+    window.addEventListener("pageshow", function () { leaving = false; stage.classList.remove("leaving"); });
+    document.querySelectorAll('a[href="#"]').forEach(function (a) {
+      a.addEventListener("click", function (e) { e.preventDefault(); });
+    });
+  })();
+</script>
+</body>
+</html>

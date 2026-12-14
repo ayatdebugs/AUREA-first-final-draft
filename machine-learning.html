@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Machine Learning - AUREA</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<div class="stage" id="stage">
+  <div class="bg"></div>
+  <aside class="sidebar">
+    <div class="hline h1"></div>
+    <div class="hline h2"></div>
+    <div class="vline v1"></div>
+    <div class="vline v2"></div>
+    <div class="vline v3"></div>
+    <div class="brand-name">AUREA</div>
+    <div class="brand-sub">Navigation</div>
+    <nav>
+      <a class="nav-item" href="index.html" style="top:172px" data-section="overview">
+        <img class="nav-icon" src="overview.png" alt="" />
+        <span class="nav-title">Overview</span>
+        <span class="nav-desc">Welcome page. Introduction</span>
+      </a>
+      <a class="nav-item" href="dashboard.html" style="top:226px" data-section="dashboard">
+        <img class="nav-icon" src="Dashboard.png" alt="" />
+        <span class="nav-title">Dashboard</span>
+        <span class="nav-desc">All key findings at a glance</span>
+      </a>
+      <a class="nav-item" href="database.html" style="top:280px" data-section="database">
+        <img class="nav-icon" src="database.png" alt="" />
+        <span class="nav-title">Database</span>
+        <span class="nav-desc">Full cleaned dataset table</span>
+      </a>
+      <a class="nav-item" href="visualization.html" style="top:334px" data-section="visualization">
+        <img class="nav-icon" src="visuals.png" alt="" />
+        <span class="nav-title">Visualization</span>
+        <span class="nav-desc">Graphs, plots and insights</span>
+      </a>
+      <a class="nav-item active" href="machine-learning.html" style="top:384px" data-section="machine-learning">
+        <img class="nav-icon" src="machine.png" alt="" />
+        <span class="nav-title">Machine Learning</span>
+        <span class="nav-desc">Apriori and decision tree</span>
+      </a>
+      <a class="nav-item" href="about.html" style="top:431px" data-section="about">
+        <img class="nav-icon" src="about.png" alt="" />
+        <span class="nav-title">About</span>
+        <span class="nav-desc">Project summary and research questions</span>
+      </a>
+      <a class="nav-item" href="credits.html" style="top:485px" data-section="credits">
+        <img class="nav-icon" src="credits.png" alt="" />
+        <span class="nav-title">Credits</span>
+        <span class="nav-desc">Team members and contributions</span>
+      </a>
+    </nav>
+    <img class="tower" src="tower-deco.png.png" alt="" />
+  </aside>
+  <div class="fiber"></div>
+  <img class="swirl" src="sidebar-paper.png.png" alt="" />
+  <img class="pg-icon" src="machine.png" alt="" style="left:250px;top:25px;height:63px" />
+  <h2 class="pg-title" style="left:321px;top:24px">Machine learning</h2>
+  <p class="pg-sub" style="left:321px;top:54px">Check our algorithms and<br />decision tree</p>
+
+  <section class="panel p-tree">
+    <div class="box-title">Decision Tree</div>
+    <div class="box-sub">Predicts Price_Class (Low / Medium / High) without Price &middot; uses Bedrooms, Bathrooms, Living_Area, Land_Area, Floors, Condition, Year_Built</div>
+    <div class="legend"><span><i class="chip" style="background:#f8e3c0"></i>Low</span><span><i class="chip" style="background:#a56b7e"></i>Medium</span><span><i class="chip" style="background:#350b1d"></i>High</span></div>
+    <div class="tree-scroll"><svg class="ch tree-svg" width="542" height="258" viewBox="0 0 542 258" xmlns="http://www.w3.org/2000/svg"><path d="M 394.0 54.0 C 409.0 54.0 409.0 29.0 424.0 29.0" fill="none" stroke="#350b1d" stroke-width="1.4" /><text x="421.0" y="25.0" text-anchor="end" font-size="8" fill="#350b1d">yes</text><path d="M 394.0 54.0 C 409.0 54.0 409.0 79.0 424.0 79.0" fill="none" stroke="#350b1d" stroke-width="1.4" /><text x="421.0" y="75.0" text-anchor="end" font-size="8" fill="#350b1d">no</text><path d="M 394.0 154.0 C 409.0 154.0 409.0 129.0 424.0 129.0" fill="none" stroke="#350b1d" stroke-width="1.4" /><text x="421.0" y="125.0" text-anchor="end" font-size="8" fill="#350b1d">yes</text><path d="M 394.0 154.0 C 409.0 154.0 409.0 179.0 424.0 179.0" fill="none" stroke="#350b1d" stroke-width="1.4" /><text x="421.0" y="175.0" text-anchor="end" font-size="8" fill="#350b1d">no</text><path d="M 256.0 104.0 C 271.0 104.0 271.0 54.0 286.0 54.0" fill="none" stroke="#350b1d" stroke-width="1.4" /><text x="283.0" y="50.0" text-anchor="end" font-size="8" fill="#350b1d">yes</text><path d="M 256.0 104.0 C 271.0 104.0 271.0 154.0 286.0 154.0" fill="none" stroke="#350b1d" stroke-width="1.4" /><text x="283.0" y="150.0" text-anchor="end" font-size="8" fill="#350b1d">no</text><path d="M 118.0 166.5 C 133.0 166.5 133.0 104.0 148.0 104.0" fill="none" stroke="#350b1d" stroke-width="1.4" /><text x="145.0" y="100.0" text-anchor="end" font-size="8" fill="#350b1d">yes</text><path d="M 118.0 166.5 C 133.0 166.5 133.0 229.0 148.0 229.0" fill="none" stroke="#350b1d" stroke-width="1.4" /><text x="145.0" y="225.0" text-anchor="end" font-size="8" fill="#350b1d">no</text><rect x="424.0" y="10.0" width="108" height="38" rx="9" fill="#f8e3c0" stroke="#350b1d" stroke-width="1.2" /><text x="478.0" y="25.0" text-anchor="middle" font-size="11" font-weight="700" fill="#350b1d">Low</text><text x="478.0" y="38.0" text-anchor="middle" font-size="8.5" fill="#350b1d">n=1685 (66%)</text><rect x="424.0" y="60.0" width="108" height="38" rx="9" fill="#a56b7e" stroke="#350b1d" stroke-width="1.2" /><text x="478.0" y="75.0" text-anchor="middle" font-size="11" font-weight="700" fill="#fff1ea">Medium</text><text x="478.0" y="88.0" text-anchor="middle" font-size="8.5" fill="#fff1ea">n=931 (53%)</text><rect x="286.0" y="35.0" width="108" height="38" rx="9" fill="#fff1ea" stroke="#350b1d" stroke-width="1.4" /><text x="340.0" y="58.0" text-anchor="middle" font-size="10" font-weight="700" fill="#2c0f26">Land_Area&gt;=5125</text><rect x="424.0" y="110.0" width="108" height="38" rx="9" fill="#a56b7e" stroke="#350b1d" stroke-width="1.2" /><text x="478.0" y="125.0" text-anchor="middle" font-size="11" font-weight="700" fill="#fff1ea">Medium</text><text x="478.0" y="138.0" text-anchor="middle" font-size="8.5" fill="#fff1ea">n=1539 (41%)</text><rect x="424.0" y="160.0" width="108" height="38" rx="9" fill="#350b1d" stroke="#350b1d" stroke-width="1.2" /><text x="478.0" y="175.0" text-anchor="middle" font-size="11" font-weight="700" fill="#f0b49a">High</text><text x="478.0" y="188.0" text-anchor="middle" font-size="8.5" fill="#f0b49a">n=456 (54%)</text><rect x="286.0" y="135.0" width="108" height="38" rx="9" fill="#fff1ea" stroke="#350b1d" stroke-width="1.4" /><text x="340.0" y="158.0" text-anchor="middle" font-size="10" font-weight="700" fill="#2c0f26">Year_Built&gt;=1954</text><rect x="148.0" y="85.0" width="108" height="38" rx="9" fill="#fff1ea" stroke="#350b1d" stroke-width="1.4" /><text x="202.0" y="108.0" text-anchor="middle" font-size="10" font-weight="700" fill="#2c0f26">Living_Area&lt; 1735</text><rect x="148.0" y="210.0" width="108" height="38" rx="9" fill="#350b1d" stroke="#350b1d" stroke-width="1.2" /><text x="202.0" y="225.0" text-anchor="middle" font-size="11" font-weight="700" fill="#f0b49a">High</text><text x="202.0" y="238.0" text-anchor="middle" font-size="8.5" fill="#f0b49a">n=1785 (72%)</text><rect x="10.0" y="147.5" width="108" height="38" rx="9" fill="#fff1ea" stroke="#350b1d" stroke-width="1.4" /><text x="64.0" y="170.5" text-anchor="middle" font-size="10" font-weight="700" fill="#2c0f26">Living_Area&lt; 2449</text></svg></div>
+    <div class="cm-wrap"><div class="cm-title">Confusion matrix (test set) <span>accuracy 56.8%</span></div><table class="cm"><tr><th></th><th>Low</th><th>Medium</th><th>High</th></tr><tr><th>Low</th><td class="hit">276</td><td class="">222</td><td class="">41</td></tr><tr><th>Medium</th><td class="">143</td><td class="hit">248</td><td class="">136</td></tr><tr><th>High</th><td class="">22</td><td class="">127</td><td class="hit">383</td></tr></table><div class="cm-note">Recall per class: Low 51% &middot; Medium 47% &middot; High 72%</div></div>
+
+  </section>
+
+  <section class="panel p-apr">
+    <div class="box-title">Apriori Association Rules</div>
+    <div class="box-sub">min support 5% &middot; min confidence 60% &middot; lift &gt; 1 &middot; 55 rules &middot; click a header to sort</div>
+    <div class="t-head"><span></span><span class="t-info" id="a-info"></span></div>
+    <div class="t-tools">
+      <input class="t-search" id="a-q" type="text" placeholder="Search rules..." />
+      <button class="t-btn" id="a-prev">&lsaquo;</button>
+      <button class="t-btn" id="a-next">&rsaquo;</button>
+    </div>
+    <div class="t-scroll" id="a-scroll">
+      <table class="dash-table"><thead id="a-head"></thead><tbody id="a-body"></tbody></table>
+    </div>
+  </section>
+<div class="aurea-mark">AUREA</div>
+</div>
+<script>
+  (function () {
+    var W = 1177, H = 737, stage = document.getElementById("stage");
+    function fit() {
+      var s = Math.min(window.innerWidth / W, window.innerHeight / H);
+      stage.style.transform = "translate(" + ((window.innerWidth - W * s) / 2) + "px," +
+                              ((window.innerHeight - H * s) / 2) + "px) scale(" + s + ")";
+    }
+    window.addEventListener("resize", fit); fit();
+    var leaving = false;
+    document.querySelectorAll("a[href]").forEach(function (a) {
+      var h = a.getAttribute("href");
+      if (!h || h.charAt(0) === "#") return;
+      a.addEventListener("click", function (e) {
+        if (e.ctrlKey || e.metaKey || e.shiftKey || e.button !== 0) return;
+        e.preventDefault();
+        if (leaving) return;
+        leaving = true;
+        stage.classList.add("leaving");
+        setTimeout(function () { window.location.href = h; }, 260);
+      });
+    });
+    window.addEventListener("pageshow", function () { leaving = false; stage.classList.remove("leaving"); });
+    document.querySelectorAll('a[href="#"]').forEach(function (a) {
+      a.addEventListener("click", function (e) { e.preventDefault(); });
+    });
+  })();
+
+  function makeTable(o) {
+    function $(id) { return document.getElementById(id); }
+    var head = $(o.head), body = $(o.body), info = $(o.info), prev = $(o.prev),
+        next = $(o.next), q = $(o.q), scroll = $(o.scroll);
+    var PAGE = o.page || 50, BAR = (o.bar === undefined ? -1 : o.bar);
+    var rows = [], flags = null, idx = [], page = 0, sortCol = -1, sortDir = 1, maxBar = 1;
+    function esc(s) { return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;"); }
+    function num(s) { var n = parseFloat(String(s).replace(/[$,%]/g, "")); return isNaN(n) ? null : n; }
+    function buildHead() {
+      head.innerHTML = "<tr>" + o.cols.map(function (c, i) {
+        var arrow = i === sortCol ? (sortDir > 0 ? " ▲" : " ▼") : "";
+        return '<th data-i="' + i + '">' + esc(c) + arrow + "</th>";
+      }).join("") + "</tr>";
+      Array.prototype.forEach.call(head.querySelectorAll("th"), function (th) {
+        th.onclick = function () {
+          var i = parseInt(th.getAttribute("data-i"), 10);
+          if (sortCol === i) sortDir = -sortDir; else { sortCol = i; sortDir = 1; }
+          sortIdx(); page = 0; buildHead(); render();
+        };
+      });
+    }
+    function sortIdx() {
+      if (sortCol < 0) return;
+      idx.sort(function (a, b) {
+        var x = rows[a][sortCol], y = rows[b][sortCol];
+        if (x === "NA" && y !== "NA") return 1;
+        if (y === "NA" && x !== "NA") return -1;
+        var nx = num(x), ny = num(y);
+        if (nx !== null && ny !== null) return (nx - ny) * sortDir;
+        return String(x).localeCompare(String(y)) * sortDir;
+      });
+    }
+    function filterIdx() {
+      var t = q ? q.value.trim().toLowerCase() : "";
+      idx = [];
+      for (var i = 0; i < rows.length; i++) {
+        if (!t || rows[i].join(" ").toLowerCase().indexOf(t) !== -1) idx.push(i);
+      }
+      sortIdx();
+    }
+    function render() {
+      var pages = Math.max(1, Math.ceil(idx.length / PAGE));
+      if (page > pages - 1) page = pages - 1;
+      var start = page * PAGE, end = Math.min(idx.length, start + PAGE), html = [];
+      for (var k = start; k < end; k++) {
+        var i = idx[k], r = rows[i], f = flags ? flags[i] : "";
+        var tds = r.map(function (c, ci) {
+          if (c === "NA") return '<td class="na">NA</td>';
+          if (ci === BAR) {
+            var v = num(c) || 0;
+            return '<td><div class="bar"><i style="width:' + Math.max(4, v / maxBar * 100) + '%"></i><span>' + esc(c) + "</span></div></td>";
+          }
+          return "<td>" + esc(c) + "</td>";
+        }).join("");
+        html.push("<tr" + (f ? ' class="flag-' + f + '"' : "") + ">" + tds + "</tr>");
+      }
+      body.innerHTML = html.join("");
+      info.textContent = idx.length.toLocaleString() + " rows · page " + (page + 1) + "/" + pages;
+      prev.disabled = page === 0; next.disabled = page >= pages - 1;
+      scroll.scrollTop = 0;
+    }
+    function set(r, f) {
+      rows = r; flags = f || null; maxBar = 1; page = 0;
+      if (BAR >= 0) rows.forEach(function (row) { var v = num(row[BAR]); if (v !== null && v > maxBar) maxBar = v; });
+      filterIdx(); render();
+    }
+    prev.onclick = function () { page--; render(); };
+    next.onclick = function () { page++; render(); };
+    if (q) q.addEventListener("input", function () { page = 0; filterIdx(); render(); });
+    buildHead();
+    return { set: set };
+  }
+
+  (function () {
+    var t = makeTable({ head: "a-head", body: "a-body", info: "a-info", prev: "a-prev", next: "a-next",
+                        q: "a-q", scroll: "a-scroll", cols: ["Rule","Supp.","Conf.","Lift"], page: 25, bar: 3 });
+    t.set([["{Living_Area=Large, Land_Area=Large, Bathrooms=Luxury} => {Price=High}","0.06","0.85","2.55"],["{Living_Area=Large, Bedrooms=Many_4plus, Bathrooms=Luxury, Floors=Multi_Floor} => {Price=High}","0.08","0.83","2.49"],["{Living_Area=Large, Bathrooms=Luxury, Floors=Multi_Floor} => {Price=High}","0.09","0.83","2.48"],["{Living_Area=Large, Land_Area=Large, Bedrooms=Many_4plus, Floors=Multi_Floor} => {Price=High}","0.06","0.82","2.48"],["{Land_Area=Large, Bedrooms=Many_4plus, Bathrooms=Luxury} => {Price=High}","0.05","0.82","2.45"],["{Bedrooms=Many_4plus, Bathrooms=Luxury, Floors=Multi_Floor} => {Price=High}","0.08","0.80","2.40"],["{Living_Area=Large, Year_Built=Modern, Bathrooms=Luxury, Condition=Average} => {Price=High}","0.06","0.80","2.39"],["{Living_Area=Large, Land_Area=Large, Floors=Multi_Floor} => {Price=High}","0.08","0.79","2.37"],["{Land_Area=Large, Bathrooms=Luxury} => {Price=High}","0.06","0.79","2.37"],["{Living_Area=Large, Year_Built=Modern, Bedrooms=Many_4plus, Bathrooms=Luxury} => {Price=High}","0.05","0.79","2.37"],["{Living_Area=Large, Year_Built=Modern, Bathrooms=Luxury} => {Price=High}","0.06","0.79","2.37"],["{Living_Area=Large, Bathrooms=Luxury} => {Price=High}","0.11","0.79","2.36"],["{Land_Area=Large, Bedrooms=Many_4plus, Floors=Multi_Floor, Condition=Average} => {Price=High}","0.05","0.76","2.28"],["{Living_Area=Large, Land_Area=Large, Bedrooms=Many_4plus, Condition=Average} => {Price=High}","0.06","0.76","2.27"],["{Living_Area=Large, Land_Area=Large, Bedrooms=Many_4plus} => {Price=High}","0.09","0.75","2.26"],["{Bathrooms=Luxury, Floors=Multi_Floor} => {Price=High}","0.10","0.75","2.26"],["{Year_Built=Modern, Bedrooms=Many_4plus, Bathrooms=Luxury, Condition=Average} => {Price=High}","0.05","0.75","2.26"],["{Land_Area=Large, Bedrooms=Many_4plus, Floors=Multi_Floor} => {Price=High}","0.07","0.75","2.25"],["{Year_Built=Modern, Bedrooms=Many_4plus, Bathrooms=Luxury} => {Price=High}","0.05","0.75","2.24"],["{Living_Area=Small, Land_Area=Medium, Bathrooms=Basic, Floors=Single_Floor} => {Price=Low}","0.05","0.74","2.20"],["{Living_Area=Large, Land_Area=Large, Condition=Average} => {Price=High}","0.08","0.73","2.19"],["{Living_Area=Large, Land_Area=Large} => {Price=High}","0.12","0.73","2.18"],["{Bedrooms=Many_4plus, Bathrooms=Luxury} => {Price=High}","0.10","0.72","2.17"],["{Living_Area=Small, Land_Area=Medium, Bathrooms=Basic} => {Price=Low}","0.06","0.73","2.16"],["{Living_Area=Large, Bedrooms=Many_4plus, Floors=Multi_Floor} => {Price=High}","0.13","0.72","2.15"],["{Living_Area=Small, Year_Built=Mid_Age, Floors=Single_Floor} => {Price=Low}","0.06","0.72","2.14"],["{Living_Area=Large, Floors=Multi_Floor} => {Price=High}","0.17","0.70","2.12"],["{Living_Area=Small, Year_Built=Mid_Age, Bedrooms=Three} => {Price=Low}","0.05","0.71","2.11"],["{Living_Area=Small, Year_Built=Mid_Age} => {Price=Low}","0.07","0.71","2.10"],["{Year_Built=Modern, Bathrooms=Luxury, Condition=Average} => {Price=High}","0.06","0.70","2.09"],["{Living_Area=Small, Land_Area=Medium, Floors=Single_Floor} => {Price=Low}","0.07","0.70","2.09"],["{Year_Built=Modern, Bathrooms=Luxury} => {Price=High}","0.07","0.69","2.08"],["{Land_Area=Medium, Bathrooms=Basic, Floors=Single_Floor} => {Price=Low}","0.06","0.70","2.08"],["{Bathrooms=Luxury} => {Price=High}","0.12","0.69","2.06"],["{Living_Area=Small, Bedrooms=Three, Bathrooms=Basic, Floors=Single_Floor} => {Price=Low}","0.06","0.69","2.06"],["{Living_Area=Small, Land_Area=Medium} => {Price=Low}","0.08","0.69","2.06"],["{Living_Area=Large, Bedrooms=Many_4plus} => {Price=High}","0.17","0.68","2.03"],["{Land_Area=Medium, Bathrooms=Basic} => {Price=Low}","0.07","0.68","2.02"],["{Living_Area=Small, Bathrooms=Basic, Floors=Single_Floor, Condition=Average} => {Price=Low}","0.06","0.68","2.01"],["{Living_Area=Large} => {Price=High}","0.22","0.67","2.01"],["{Living_Area=Small, Bathrooms=Basic, Floors=Single_Floor} => {Price=Low}","0.11","0.67","1.97"],["{Living_Area=Small, Bedrooms=Three, Bathrooms=Basic} => {Price=Low}","0.07","0.66","1.96"],["{Land_Area=Large, Floors=Multi_Floor, Condition=Average} => {Price=High}","0.07","0.65","1.95"],["{Land_Area=Large, Floors=Multi_Floor} => {Price=High}","0.09","0.65","1.95"],["{Land_Area=Large, Bedrooms=Many_4plus, Condition=Average} => {Price=High}","0.06","0.64","1.93"],["{Bedrooms=Three, Bathrooms=Basic, Floors=Single_Floor} => {Price=Low}","0.07","0.65","1.93"],["{Living_Area=Small, Bedrooms=Three, Floors=Single_Floor} => {Price=Low}","0.09","0.65","1.91"],["{Living_Area=Small, Bathrooms=Basic, Condition=Average} => {Price=Low}","0.08","0.64","1.90"],["{Living_Area=Small, Floors=Single_Floor, Condition=Average} => {Price=Low}","0.08","0.64","1.89"],["{Living_Area=Small, Bathrooms=Basic} => {Price=Low}","0.13","0.63","1.87"],["{Living_Area=Small, Floors=Single_Floor} => {Price=Low}","0.15","0.63","1.86"],["{Bathrooms=Basic, Floors=Single_Floor, Condition=Average} => {Price=Low}","0.07","0.63","1.86"],["{Bathrooms=Basic, Floors=Single_Floor} => {Price=Low}","0.12","0.63","1.86"],["{Land_Area=Large, Bedrooms=Many_4plus} => {Price=High}","0.10","0.62","1.85"],["{Bedrooms=Three, Bathrooms=Basic} => {Price=Low}","0.08","0.61","1.80"]]);
+  })();
+
+  (function () {
+    document.querySelectorAll(".tree-scroll").forEach(function (box) {
+      var svg = box.querySelector("svg.tree-svg");
+      if (!svg) return;
+      var W = parseFloat(svg.getAttribute("width")), H = parseFloat(svg.getAttribute("height"));
+      var wrap = document.createElement("div"); wrap.className = "tree-wrap";
+      box.parentNode.insertBefore(wrap, box); wrap.appendChild(box);
+      var bar = document.createElement("div"); bar.className = "tree-zoom";
+      bar.innerHTML = '<button type="button" data-z="out" title="Zoom out">&minus;</button>' +
+                      '<button type="button" data-z="fit" title="Reset view">fit</button>' +
+                      '<button type="button" data-z="in" title="Zoom in">+</button>';
+      wrap.appendChild(bar);
+      var s = 1;
+      function apply() { svg.style.width = (W * s) + "px"; svg.style.height = (H * s) + "px"; }
+      function reset() {
+        s = Math.max(0.6, Math.min(1, (box.clientWidth - 8) / W)); apply();
+        box.scrollLeft = 0; box.scrollTop = Math.max(0, (H * s - box.clientHeight) / 2);
+      }
+      function zoom(f) {
+        var cx = (box.scrollLeft + box.clientWidth / 2) / s, cy = (box.scrollTop + box.clientHeight / 2) / s;
+        s = Math.max(0.3, Math.min(1.8, s * f)); apply();
+        box.scrollLeft = cx * s - box.clientWidth / 2; box.scrollTop = cy * s - box.clientHeight / 2;
+      }
+      bar.addEventListener("click", function (e) {
+        var z = e.target.getAttribute && e.target.getAttribute("data-z");
+        if (z === "in") zoom(1.25); else if (z === "out") zoom(0.8); else if (z === "fit") reset();
+      });
+      var drag = null;
+      box.addEventListener("pointerdown", function (e) {
+        if (e.button !== 0) return;
+        var k = box.getBoundingClientRect().width / box.offsetWidth || 1;
+        drag = { x: e.clientX, y: e.clientY, l: box.scrollLeft, t: box.scrollTop, k: k };
+        box.setPointerCapture(e.pointerId); box.classList.add("grab");
+      });
+      box.addEventListener("pointermove", function (e) {
+        if (!drag) return;
+        box.scrollLeft = drag.l - (e.clientX - drag.x) / drag.k;
+        box.scrollTop = drag.t - (e.clientY - drag.y) / drag.k;
+      });
+      function end() { drag = null; box.classList.remove("grab"); }
+      box.addEventListener("pointerup", end); box.addEventListener("pointercancel", end);
+      reset();
+    });
+  })();
+</script>
+</body>
+</html>

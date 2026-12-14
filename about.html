@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About - AUREA</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<div class="stage" id="stage">
+  <div class="bg"></div>
+  <aside class="sidebar">
+    <div class="hline h1"></div>
+    <div class="hline h2"></div>
+    <div class="vline v1"></div>
+    <div class="vline v2"></div>
+    <div class="vline v3"></div>
+    <div class="brand-name">AUREA</div>
+    <div class="brand-sub">Navigation</div>
+    <nav>
+      <a class="nav-item" href="index.html" style="top:172px" data-section="overview">
+        <img class="nav-icon" src="overview.png" alt="" />
+        <span class="nav-title">Overview</span>
+        <span class="nav-desc">Welcome page. Introduction</span>
+      </a>
+      <a class="nav-item" href="dashboard.html" style="top:226px" data-section="dashboard">
+        <img class="nav-icon" src="Dashboard.png" alt="" />
+        <span class="nav-title">Dashboard</span>
+        <span class="nav-desc">All key findings at a glance</span>
+      </a>
+      <a class="nav-item" href="database.html" style="top:280px" data-section="database">
+        <img class="nav-icon" src="database.png" alt="" />
+        <span class="nav-title">Database</span>
+        <span class="nav-desc">Full cleaned dataset table</span>
+      </a>
+      <a class="nav-item" href="visualization.html" style="top:334px" data-section="visualization">
+        <img class="nav-icon" src="visuals.png" alt="" />
+        <span class="nav-title">Visualization</span>
+        <span class="nav-desc">Graphs, plots and insights</span>
+      </a>
+      <a class="nav-item" href="machine-learning.html" style="top:384px" data-section="machine-learning">
+        <img class="nav-icon" src="machine.png" alt="" />
+        <span class="nav-title">Machine Learning</span>
+        <span class="nav-desc">Apriori and decision tree</span>
+      </a>
+      <a class="nav-item active" href="about.html" style="top:431px" data-section="about">
+        <img class="nav-icon" src="about.png" alt="" />
+        <span class="nav-title">About</span>
+        <span class="nav-desc">Project summary and research questions</span>
+      </a>
+      <a class="nav-item" href="credits.html" style="top:485px" data-section="credits">
+        <img class="nav-icon" src="credits.png" alt="" />
+        <span class="nav-title">Credits</span>
+        <span class="nav-desc">Team members and contributions</span>
+      </a>
+    </nav>
+    <img class="tower" src="tower-deco.png.png" alt="" />
+  </aside>
+  <div class="fiber"></div>
+  <img class="swirl" src="sidebar-paper.png.png" alt="" />
+  <img class="pg-icon" src="about.png" alt="" style="left:251px;top:33px;height:56px" />
+  <h2 class="pg-title" style="left:361px;top:36px">About</h2>
+  <p class="pg-sub" style="left:361px;top:72px">Project summary and research questions</p>
+
+  <section class="panel p-about">
+    <div class="about-text" id="about-text">
+      <div class="about-spacer"></div>
+      <h3>House Price Analysis</h3>
+      <p>Explore how property features, living space, condition, and construction age shape residential home prices. Built in R using RStudio, with the pages generated as HTML, CSS and JavaScript, this interactive app brings together data exploration, cleaning insights, visual trends, and two analytical models&mdash;Apriori Association Rules and Decision Tree Classification&mdash;in one place.</p>
+      <h4>What You Can Explore Here</h4>
+      <ul>
+        <li><strong>Data &amp; Cleaning:</strong> Inspect the house sales dataset, see how missing or duplicate records and outliers are handled, and check how the data is prepared before modeling.</li>
+        <li><strong>Visualizations:</strong> View key charts comparing home prices across price brackets, bedrooms, condition ratings, living area, numerical correlations, and construction periods.</li>
+        <li><strong>Apriori &amp; Association Rules:</strong> Discover property feature combinations linked to low, medium, and high price tiers using support, confidence, and lift.</li>
+        <li><strong>Decision Tree:</strong> See how a classification model predicts <code>Price_Class</code> (Low, Medium, High) without using <code>Price</code> as an input, along with accuracy, confusion matrix results, and key decision splits.</li>
+      </ul>
+      <p>Use the search boxes, sortable table headers and the Clean button across the tabs to explore the data and inspect the results.</p>
+</div>
+    <img class="castle" src="castle.png" alt="" />
+  </section>
+<div class="aurea-mark">AUREA</div>
+</div>
+<script>
+  (function () {
+    var W = 1177, H = 737, stage = document.getElementById("stage");
+    function fit() {
+      var s = Math.min(window.innerWidth / W, window.innerHeight / H);
+      stage.style.transform = "translate(" + ((window.innerWidth - W * s) / 2) + "px," +
+                              ((window.innerHeight - H * s) / 2) + "px) scale(" + s + ")";
+    }
+    window.addEventListener("resize", fit); fit();
+    var leaving = false;
+    document.querySelectorAll("a[href]").forEach(function (a) {
+      var h = a.getAttribute("href");
+      if (!h || h.charAt(0) === "#") return;
+      a.addEventListener("click", function (e) {
+        if (e.ctrlKey || e.metaKey || e.shiftKey || e.button !== 0) return;
+        e.preventDefault();
+        if (leaving) return;
+        leaving = true;
+        stage.classList.add("leaving");
+        setTimeout(function () { window.location.href = h; }, 260);
+      });
+    });
+    window.addEventListener("pageshow", function () { leaving = false; stage.classList.remove("leaving"); });
+    document.querySelectorAll('a[href="#"]').forEach(function (a) {
+      a.addEventListener("click", function (e) { e.preventDefault(); });
+    });
+  })();
+
+  (function () {
+    var el = document.getElementById("about-text");
+    function fit() {
+      var fs = 14.5;
+      el.style.fontSize = fs + "px";
+      while (el.scrollHeight > el.clientHeight + 1 && fs > 9) { fs -= 0.25; el.style.fontSize = fs + "px"; }
+    }
+    fit();
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
+    window.addEventListener("load", fit);
+  })();
+</script>
+</body>
+</html>
